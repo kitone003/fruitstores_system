@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head><title>Checkout</title></head>
+<body>
+  <h2>Checkout</h2>
+  <form action="php/checkout.php" method="POST">
+    <label>Name: <input type="text" name="customer_name" required></label><br>
+    <label>Product ID: <input type="number" name="product_id" required></label><br>
+    <label>Quantity: <input type="number" name="quantity" required></label><br>
+
+    <p>Payment Method:</p>
+    <label><input type="radio" name="payment" value="mpesa" required> M-Pesa</label><br>
+    <input type="text" name="mpesa_code" placeholder="M-Pesa Code (if paid)"><br>
+    <label><input type="radio" name="payment" value="pod"> Pay on Delivery</label><br>
+
+    <button type="submit">Place Order</button>
+  </form>
+</body>
+</html>

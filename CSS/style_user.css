@@ -1,0 +1,288 @@
+body {
+  background-color: #f3f3f3;
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+ 
+}
+
+nav {
+  background-color: #333;
+  padding: 10px;
+  color: white;
+  text-align: right;
+}
+
+nav a {
+  color: white;
+  margin-left: 15px;
+  text-decoration: none;
+}
+
+h2 {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.product-grid {
+  display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+}
+
+.product-card {
+  background-color: grey;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  padding: 10px;
+  width:100%;
+  text-align: center;
+   box-sizing: border-box;
+}
+
+.product-card img {
+  max-width: 100%;
+  height: 120px;
+  object-fit: contain;
+  border-radius: 6px;
+   margin-bottom: 10px;
+}
+
+.product-card h3 {
+  margin: 10px 0 5px;
+  font-size: 1rem;
+}
+
+.product-card .price {
+  font-weight: bold;
+  color: green;
+  font-size: 0.9rem;
+}
+
+.product-card input[type="number"] {
+  width: 50px;
+  margin-top: 5px;
+}
+
+.product-card button {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  margin-top: 8px;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+   font-size: 0.85rem;
+}
+
+.product-card .out-of-stock {
+  color: red;
+  font-weight: bold;
+   font-size: 0.9rem;
+}
+
+.no-products {
+  text-align: center;
+  color: gray;
+}
+
+form {
+  background-color: grey;
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+form label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+form textarea,
+form select,
+form input[type="text"] {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+form button {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-top: 10px;
+}
+
+form button:hover {
+  background-color: #218838;
+}
+
+.error {
+  color: red;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.cart-background {
+    background: url('../images/cart-bg.jpg') no-repeat center center;
+    background-size: cover;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.cart-container {
+    background-color: rgba(255, 255, 255, 0.97);
+    max-width: 900px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.2);
+}
+
+.cart-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.cart-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.cart-table th, .cart-table td {
+    padding: 12px;
+    border-bottom: 1px solid #ccc;
+    text-align: center;
+}
+
+.cart-table input[type="number"] {
+    width: 60px;
+    padding: 5px;
+}
+
+.cart-table button {
+    padding: 5px 10px;
+    background: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.cart-table button:hover {
+    background: #c0392b;
+}
+
+.checkout-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #27ae60;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.checkout-btn:hover {
+    background: #219150;
+}
+
+.empty-cart {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #555;
+    margin-top: 40px;
+}
+
+.checkout-background {
+    background: url('../images/admin.jpg') no-repeat center center;
+    background-size: cover;
+    padding: 40px 0;
+}
+
+.checkout-container {
+    background: rgba(255, 255, 255, 0.95);
+    max-width: 650px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.1);
+}
+
+.auth-background {
+  background-image: url('../images/fruit.jpg'); /* adjust path if needed */
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  min-height: 100vh;
+}
+
+.auth-form {
+  
+  background-color: rgba(255, 255, 255, 0.95);
+  max-width: 400px;
+  margin: 60px auto;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.auth-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+   color: #007bff;
+}
+
+.auth-form label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: bold;
+  color : #333;
+}
+
+.auth-form input[type="text"],
+.auth-form input[type="email"],
+.auth-form input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+.auth-form button {
+  background-color: #007bff;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  width: 100%;
+}
+
+.auth-form button:hover {
+  background-color: #0056b3;
+}
+
+.auth-form .error {
+  color: red;
+  text-align: center;
+  margin-bottom: 15px;
+}
